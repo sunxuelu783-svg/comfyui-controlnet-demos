@@ -11,6 +11,12 @@
 | [Pose_Watercolor.json](Pose_Watercolor.json) | 瑜伽照片 → OpenPose 骨架 → 水彩角色 | 生成了翠绿色的森林守护者。双臂平伸的动作清楚，斗篷遮住了部分腿部，因此弓步没有原照明显。 |
 | [Space_Poster.json](Space_Poster.json) | 宇航员照片 → Canny 边缘图与原图编码 → 复古海报 | 将照片转成橙蓝配色的插画，保留了左侧旗帜、右侧火箭和右下方头盔的大致布局。 |
 
+## 成品展示
+
+| OpenPose · 水彩角色插画 | Canny · 复古太空海报 |
+| --- | --- |
+| ![水彩森林守护者](Illustration_00001_.png) | ![复古太空海报](Poster_00001_.png) |
+
 ## 准备环境
 
 安装 ComfyUI。运行 OpenPose 工作流还需安装 [comfyui_controlnet_aux](https://github.com/Fannovel16/comfyui_controlnet_aux)，并准备其 OpenPose 身体检测权重。Canny 使用 ComfyUI 内置节点。将下列模型放到 ComfyUI 对应目录，重启后在节点中确认文件名。
