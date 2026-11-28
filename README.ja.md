@@ -11,6 +11,12 @@ ComfyUI をローカル環境で動かし、写真を参考にした二つの画
 | [Pose_Watercolor.json](Pose_Watercolor.json) | ヨガの写真 → OpenPose の骨格画像 → 水彩イラスト | 緑色のマントを着た森の守護者を生成しました。両腕を広げた姿勢は反映されましたが、脚の一部が衣装に隠れ、元の写真ほど踏み込みは明確に見えません。 |
 | [Space_Poster.json](Space_Poster.json) | 宇宙飛行士の写真 → Canny の輪郭画像と元画像のエンコード → レトロポスター | 写真をオレンジと紺を基調としたイラストに変換し、左の旗、右のロケット、右下のヘルメットのおおまかな配置を維持しました。 |
 
+## 生成結果
+
+| OpenPose・水彩風キャラクター | Canny・レトロな宇宙ポスター |
+| --- | --- |
+| ![森の守護者の水彩イラスト](Illustration_00001_.png) | ![レトロな宇宙ポスター](Poster_00001_.png) |
+
 ## 動作環境とモデル
 
 ComfyUI を用意します。OpenPose を使うワークフローでは、[comfyui_controlnet_aux](https://github.com/Fannovel16/comfyui_controlnet_aux) と OpenPose の人体検出用の重みも必要です。Canny は ComfyUI の標準ノードを使用します。モデルを以下のディレクトリに配置し、ComfyUI を再起動してノードのファイル名を確認してください。
